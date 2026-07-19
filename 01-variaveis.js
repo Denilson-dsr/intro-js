@@ -27,8 +27,7 @@ console.log(nome)
 let nomeDaPessoa = "Cristine"
 
 //redeclarando uma variavel do tipo
-let
-nomeDaPessoa = "Victor"
+let nomeDaPessoa2 = "joao"
 console.log(nomeDaPessoa)
 
 // 3 - var
